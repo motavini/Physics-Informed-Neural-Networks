@@ -1,4 +1,4 @@
-# Physics-Informed Neural Networks (PINNs) Portfolio
+# Physics-Informed Neural Networks (PINNs)
 
 This repository contains three research projects using Physics-Informed Neural Networks (PINNs) implemented with [DeepXDE](https://github.com/lululxvi/deepxde) and TensorFlow.
 
@@ -41,10 +41,3 @@ Each project demonstrates a different application of PINNs in modeling physical 
   - Plots: `velocity_pressure.png`, `velocity_magnitude_field.png`, `velocity_vector_field.png`.
 
 ---
-
-## Installation
-
-1. Clone this repository:
-```bash
-git clone https://github.com/your-username/pinns-portfolio.git
-cd pinns-portfolio
